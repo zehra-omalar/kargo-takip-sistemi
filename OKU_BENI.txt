@@ -1,0 +1,33 @@
+ZEOMA EXPRESS - AKILLI KARGO TAKİP SİSTEMİ (TAM SÜRÜM - TEK KLASÖR)
+===================================================================
+
+BU KLASÖRDEKİ TÜM DOSYALAR (EKSİKSİZ TAM PAKET)
+-----------------------------------------------
+1. index.html                   : Tasarım, HTML/CSS ve tüm yorum satırları korunmuş ana proje sayfası
+2. db.php                       : PDO ile MySQL bağlantı ve otomatik tablo/veri kurulum dosyası
+3. api.php                      : Kargo listeleme, ekleme, durum güncelleme, silme ve giriş PHP API dosyası
+4. veritabani.sql               : phpMyAdmin üzerinden içe aktarılabilen hazır MySQL veritabanı dosyası
+5. kurulum.php                  : Tarayıcıdan veritabanı/phpMyAdmin durumunu gösteren ve verileri sıfırlayabilen kontrol sayfası
+6. baslat.bat                   : WampServer çakışması olmadan XAMPP üzerinden projeyi ve phpMyAdmin'i tek tıkla açan başlatıcı
+7. ZeomaExpress_Siteyi_Ac.url   : Kargo takip sitesini (http://localhost/ZeomaExpress/) doğrudan açan kısayol
+8. phpMyAdmin_zeoma_express.url : phpMyAdmin'de zeoma_express tablolarını doğrudan açan kısayol
+9. OKU_BENI.txt                 : Bu açıklama dosyası
+
+NASIL KULLANILIR?
+-----------------
+- Bu klasördeki "baslat.bat" veya "ZeomaExpress_Siteyi_Ac.url" dosyasına çift tıklamanız yeterlidir.
+- Veritabanı kontrol ekranı için: http://localhost/ZeomaExpress/kurulum.php
+- Kargo takip ana ekranı için   : http://localhost/ZeomaExpress/
+- phpMyAdmin tabloları için     : http://localhost/phpmyadmin/index.php?route=/database/structure&db=zeoma_express
+
+ÇAKIŞMA VE GÜVENLİK NOTU
+------------------------
+- WampServer ve XAMPP aynı anda çalışırsa Port 80 ve 3306 çakışır; bu nedenle WampServer kapalı tutulup
+  yalnızca XAMPP kullanılacak şekilde ayarlanmıştır.
+- Diğer projelerinize (zeoma, sanalkıyafet vb.) ve diğer veritabanlarınıza (zeoma_db, zeoma_takip)
+  hiçbir şekilde dokunmaz; yalnızca "ZeomaExpress" klasörü ve "zeoma_express" veritabanı ile çalışır.
+
+ÖRNEK SİSTEM GİRİŞİ
+-------------------
+Kullanıcı Adı : zeoma
+Şifre         : 1234
